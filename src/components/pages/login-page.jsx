@@ -73,7 +73,8 @@ export default function LoginPage() {
     const passwords = {
       "2400032966@kluniversity.in": "KL2400608",
       "2400031909@kluniversity.in": "KL2400404", 
-      "2400032963@kluniversity.in": "KL2400963"
+      "2345": "90909",
+      "8978": "12345"
     }
     handleChange('password', passwords[demoUsername] || 'password')
     setCaptchaInput(captcha)
@@ -126,7 +127,7 @@ export default function LoginPage() {
             {/* Username */}
             <div>
               <input
-                type="email"
+                type="text"
                 placeholder="Username / Email"
                 value={values.username}
                 onChange={(e) => handleChange('username', e.target.value)}
@@ -221,14 +222,14 @@ export default function LoginPage() {
                 <div className="text-xs font-bold text-blue-700">Student</div>
               </button>
               <button
-                onClick={() => setDemo("faculty", "2400031909@kluniversity.in")}
+                onClick={() => setDemo("faculty", "2345")}
                 className="p-3 bg-green-50 hover:bg-green-100 rounded-2xl transition-all"
               >
                 <div className="text-3xl mb-1">👨‍🏫</div>
                 <div className="text-xs font-bold text-green-700">Faculty</div>
               </button>
               <button
-                onClick={() => setDemo("admin", "2400032963@kluniversity.in")}
+                onClick={() => setDemo("admin", "8978")}
                 className="p-3 bg-purple-50 hover:bg-purple-100 rounded-2xl transition-all"
               >
                 <div className="text-3xl mb-1">👨‍💼</div>

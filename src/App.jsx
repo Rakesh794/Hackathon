@@ -17,6 +17,7 @@ import FacultyFeedbackPage from "./pages/FacultyFeedbackPage"
 import HostelPage from "./pages/HostelPage"
 import FeePaymentPage from "./pages/FeePaymentPage"
 import ProfilePage from "./pages/ProfilePage"
+import LibraryPage from "./pages/LibraryPage"
 
 function ProtectedRoute({ children }) {
   const { user, isLoading } = useAuth()
@@ -59,6 +60,7 @@ function AppRoutes() {
         <Route path="faculty-feedback" element={<FacultyFeedbackPage />} />
         <Route path="hostel" element={<HostelPage />} />
         <Route path="fee-payment" element={<FeePaymentPage />} />
+        <Route path="library" element={<LibraryPage />} />
         <Route path="profile" element={<ProfilePage />} />
       </Route>
 

@@ -93,6 +93,12 @@ export default function Sidebar() {
       roles: ['student'] 
     },
     { 
+      path: '/library', 
+      label: 'Library', 
+      icon: '📚',
+      roles: ['student'] 
+    },
+    { 
       path: '/fee-payment', 
       label: 'Fee Payment', 
       icon: '💳',

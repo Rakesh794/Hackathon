@@ -10,62 +10,77 @@ export default function InternalMarksPage() {
   const [selectedSubject, setSelectedSubject] = useState('all')
   const [selectedSemester, setSelectedSemester] = useState('current')
 
-  const subjects = ['all', 'Data Structures', 'Database Systems', 'Web Development', 'Algorithms', 'Operating Systems', 'Artificial Intelligence & Machine Learning', 'English Communication', 'Software Engineering', 'Computer Networks']
+  const subjects = ['all', 'AIML', 'Java', 'Front-End', 'Maths', 'Networks']
   const semesters = ['current', 'Fall 2024', 'Spring 2024', 'Fall 2023']
 
   const mockInternalMarks = [
     {
       id: 1,
-      subject: 'Data Structures',
+      subject: 'AIML',
+      subjectName: 'Artificial Intelligence & Machine Learning',
+      instructor: 'Prasunna',
       semester: 'Fall 2024',
       assessments: [
-        { type: 'Assignment 1', maxMarks: 20, obtainedMarks: 18, date: '2024-09-15', weightage: '10%' },
-        { type: 'Quiz 1', maxMarks: 10, obtainedMarks: 9, date: '2024-09-25', weightage: '5%' },
-        { type: 'Mid-term', maxMarks: 50, obtainedMarks: 42, date: '2024-10-15', weightage: '25%' },
-        { type: 'Assignment 2', maxMarks: 20, obtainedMarks: 19, date: '2024-11-01', weightage: '10%' },
-        { type: 'Quiz 2', maxMarks: 10, obtainedMarks: 8, date: '2024-11-15', weightage: '5%' }
+        { type: 'Assignment 1 - ML Basics', maxMarks: 30, obtainedMarks: 28, date: '2024-09-15', weightage: '15%' },
+        { type: 'Quiz 1 - AI Concepts', maxMarks: 20, obtainedMarks: 19, date: '2024-09-25', weightage: '10%' },
+        { type: 'Mid-term Exam', maxMarks: 60, obtainedMarks: 56, date: '2024-10-15', weightage: '30%' },
+        { type: 'Assignment 2 - Neural Networks', maxMarks: 30, obtainedMarks: 29, date: '2024-11-01', weightage: '15%' },
+        { type: 'Project - ML Model', maxMarks: 40, obtainedMarks: 38, date: '2024-11-20', weightage: '20%' },
+        { type: 'Quiz 2 - Deep Learning', maxMarks: 20, obtainedMarks: 18, date: '2024-11-25', weightage: '10%' }
       ],
-      totalObtained: 96,
-      totalMax: 110,
-      percentage: 87.3
+      totalObtained: 188,
+      totalMax: 200,
+      percentage: 94.0
     },
     {
       id: 2,
-      subject: 'Database Systems',
+      subject: 'Java',
+      subjectName: 'Java Programming',
+      instructor: 'Padmavathi',
       semester: 'Fall 2024',
       assessments: [
-        { type: 'Assignment 1', maxMarks: 25, obtainedMarks: 22, date: '2024-09-20', weightage: '15%' },
-        { type: 'Lab Test 1', maxMarks: 30, obtainedMarks: 28, date: '2024-10-05', weightage: '20%' },
-        { type: 'Mid-term', maxMarks: 50, obtainedMarks: 45, date: '2024-10-20', weightage: '30%' },
-        { type: 'Assignment 2', maxMarks: 25, obtainedMarks: 23, date: '2024-11-05', weightage: '15%' }
+        { type: 'Assignment 1 - OOP Concepts', maxMarks: 25, obtainedMarks: 23, date: '2024-09-18', weightage: '15%' },
+        { type: 'Lab Test 1 - Basic Programs', maxMarks: 30, obtainedMarks: 28, date: '2024-09-28', weightage: '20%' },
+        { type: 'Quiz 1 - Java Fundamentals', maxMarks: 15, obtainedMarks: 14, date: '2024-10-05', weightage: '10%' },
+        { type: 'Mid-term Exam', maxMarks: 50, obtainedMarks: 47, date: '2024-10-18', weightage: '25%' },
+        { type: 'Assignment 2 - Collections', maxMarks: 25, obtainedMarks: 24, date: '2024-11-08', weightage: '15%' },
+        { type: 'Lab Test 2 - Advanced Java', maxMarks: 30, obtainedMarks: 27, date: '2024-11-22', weightage: '15%' }
       ],
-      totalObtained: 118,
-      totalMax: 130,
-      percentage: 90.8
+      totalObtained: 163,
+      totalMax: 175,
+      percentage: 93.1
     },
     {
       id: 3,
-      subject: 'Web Development',
+      subject: 'Front-End',
+      subjectName: 'Front-End Development',
+      instructor: 'K V Prasad',
       semester: 'Fall 2024',
       assessments: [
-        { type: 'Project 1', maxMarks: 40, obtainedMarks: 36, date: '2024-09-30', weightage: '25%' },
-        { type: 'Quiz 1', maxMarks: 15, obtainedMarks: 14, date: '2024-10-10', weightage: '10%' },
-        { type: 'Mid-term Practical', maxMarks: 50, obtainedMarks: 47, date: '2024-10-25', weightage: '30%' },
-        { type: 'Assignment', maxMarks: 20, obtainedMarks: 18, date: '2024-11-10', weightage: '15%' }
+        { type: 'Assignment 1 - HTML/CSS', maxMarks: 25, obtainedMarks: 24, date: '2024-09-20', weightage: '15%' },
+        { type: 'Project 1 - Responsive Design', maxMarks: 35, obtainedMarks: 33, date: '2024-10-02', weightage: '20%' },
+        { type: 'Quiz 1 - JavaScript Basics', maxMarks: 20, obtainedMarks: 18, date: '2024-10-10', weightage: '10%' },
+        { type: 'Mid-term Practical', maxMarks: 50, obtainedMarks: 48, date: '2024-10-20', weightage: '25%' },
+        { type: 'Assignment 2 - React Components', maxMarks: 30, obtainedMarks: 28, date: '2024-11-05', weightage: '15%' },
+        { type: 'Final Project - Web App', maxMarks: 40, obtainedMarks: 37, date: '2024-11-28', weightage: '15%' }
       ],
-      totalObtained: 115,
-      totalMax: 125,
-      percentage: 92.0
+      totalObtained: 188,
+      totalMax: 200,
+      percentage: 94.0
     },
     {
       id: 4,
-      subject: 'Artificial Intelligence & Machine Learning',
+      subject: 'Maths',
+      subjectName: 'Mathematics',
+      instructor: 'Ibrahim',
       semester: 'Fall 2024',
       assessments: [
-        { type: 'ML Assignment 1', maxMarks: 30, obtainedMarks: 28, date: '2024-09-25', weightage: '20%' },
-        { type: 'AI Quiz', maxMarks: 20, obtainedMarks: 19, date: '2024-10-08', weightage: '15%' },
-        { type: 'Mid-term', maxMarks: 60, obtainedMarks: 55, date: '2024-10-22', weightage: '35%' },
-        { type: 'Project Work', maxMarks: 40, obtainedMarks: 38, date: '2024-11-12', weightage: '30%' }
+        { type: 'Assignment 1 - Calculus', maxMarks: 20, obtainedMarks: 19, date: '2024-09-22', weightage: '15%' },
+        { type: 'Quiz 1 - Linear Algebra', maxMarks: 15, obtainedMarks: 14, date: '2024-10-01', weightage: '10%' },
+        { type: 'Mid-term Exam', maxMarks: 60, obtainedMarks: 57, date: '2024-10-22', weightage: '35%' },
+        { type: 'Assignment 2 - Probability', maxMarks: 20, obtainedMarks: 19, date: '2024-11-10', weightage: '15%' },
+        { type: 'Quiz 2 - Statistics', maxMarks: 15, obtainedMarks: 13, date: '2024-11-18', weightage: '10%' },
+        { type: 'Problem Solving Test', maxMarks: 20, obtainedMarks: 18, date: '2024-11-26', weightage: '15%' }
       ],
       totalObtained: 140,
       totalMax: 150,
@@ -73,45 +88,21 @@ export default function InternalMarksPage() {
     },
     {
       id: 5,
-      subject: 'English Communication',
+      subject: 'Networks',
+      subjectName: 'Computer Networks',
+      instructor: 'Satheesh Babu',
       semester: 'Fall 2024',
       assessments: [
-        { type: 'Essay Writing', maxMarks: 25, obtainedMarks: 22, date: '2024-09-18', weightage: '25%' },
-        { type: 'Presentation', maxMarks: 20, obtainedMarks: 18, date: '2024-10-02', weightage: '20%' },
-        { type: 'Mid-term', maxMarks: 40, obtainedMarks: 35, date: '2024-10-18', weightage: '40%' },
-        { type: 'Group Discussion', maxMarks: 15, obtainedMarks: 14, date: '2024-11-08', weightage: '15%' }
+        { type: 'Assignment 1 - Network Basics', maxMarks: 25, obtainedMarks: 22, date: '2024-09-25', weightage: '15%' },
+        { type: 'Lab Test 1 - Packet Tracer', maxMarks: 30, obtainedMarks: 27, date: '2024-10-05', weightage: '20%' },
+        { type: 'Quiz 1 - OSI Model', maxMarks: 15, obtainedMarks: 13, date: '2024-10-12', weightage: '10%' },
+        { type: 'Mid-term Exam', maxMarks: 50, obtainedMarks: 44, date: '2024-10-25', weightage: '25%' },
+        { type: 'Assignment 2 - Routing Protocols', maxMarks: 25, obtainedMarks: 23, date: '2024-11-12', weightage: '15%' },
+        { type: 'Lab Test 2 - Network Security', maxMarks: 30, obtainedMarks: 26, date: '2024-11-27', weightage: '15%' }
       ],
-      totalObtained: 89,
-      totalMax: 100,
-      percentage: 89.0
-    },
-    {
-      id: 6,
-      subject: 'Software Engineering',
-      semester: 'Fall 2024',
-      assessments: [
-        { type: 'Case Study', maxMarks: 30, obtainedMarks: 27, date: '2024-09-22', weightage: '20%' },
-        { type: 'Design Quiz', maxMarks: 20, obtainedMarks: 17, date: '2024-10-06', weightage: '15%' },
-        { type: 'Mid-term', maxMarks: 50, obtainedMarks: 46, date: '2024-10-24', weightage: '30%' },
-        { type: 'Project Design', maxMarks: 35, obtainedMarks: 32, date: '2024-11-14', weightage: '25%' }
-      ],
-      totalObtained: 122,
-      totalMax: 135,
-      percentage: 90.4
-    },
-    {
-      id: 7,
-      subject: 'Computer Networks',
-      semester: 'Fall 2024',
-      assessments: [
-        { type: 'Lab Assignment', maxMarks: 25, obtainedMarks: 21, date: '2024-09-28', weightage: '20%' },
-        { type: 'Network Quiz', maxMarks: 15, obtainedMarks: 13, date: '2024-10-12', weightage: '15%' },
-        { type: 'Mid-term', maxMarks: 45, obtainedMarks: 38, date: '2024-10-26', weightage: '30%' },
-        { type: 'Protocol Analysis', maxMarks: 30, obtainedMarks: 26, date: '2024-11-16', weightage: '25%' }
-      ],
-      totalObtained: 98,
-      totalMax: 115,
-      percentage: 85.2
+      totalObtained: 155,
+      totalMax: 175,
+      percentage: 88.6
     }
   ]
 
@@ -229,8 +220,9 @@ export default function InternalMarksPage() {
               <div className="px-6 py-4 border-b border-gray-200 bg-gray-50">
                 <div className="flex justify-between items-center">
                   <div>
-                    <h3 className="text-lg font-semibold text-gray-900">{subjectMark.subject}</h3>
-                    <p className="text-sm text-gray-600">{subjectMark.semester}</p>
+                    <h3 className="text-lg font-semibold text-gray-900">{subjectMark.subjectName}</h3>
+                    <p className="text-sm text-gray-600">Code: {subjectMark.subject} | Instructor: {subjectMark.instructor}</p>
+                    <p className="text-sm text-gray-500">{subjectMark.semester}</p>
                   </div>
                   <div className="text-right">
                     <div className="flex items-center space-x-4">

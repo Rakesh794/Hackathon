@@ -102,17 +102,26 @@ export function AuthProvider({ children }) {
           },
           { 
             id: 3, 
-            username: "2400032963@kluniversity.in", 
-            password: "KL2400963",
-            name: "Raghuvarma",
-            cgpa: 8.95,
-            totalCgpa: 10,
-            courses: ["AIML", "Java", "Front-End", "English"],
-            section: "A"
+            username: "8978", 
+            password: "12345",
+            name: "Admin User",
+            role: "admin",
+            department: "Administration",
+            designation: "System Administrator"
           },
-          { id: 4, username: "student@example.com", password: "password", name: "Demo Student", cgpa: 8.5, totalCgpa: 10 },
-          { id: 5, username: "faculty@example.com", password: "password", name: "Demo Faculty", cgpa: 0, totalCgpa: 10 },
-          { id: 6, username: "admin@example.com", password: "password", name: "Demo Admin", cgpa: 0, totalCgpa: 10 }
+          { 
+            id: 4, 
+            username: "2345", 
+            password: "90909",
+            name: "Faculty Demo",
+            role: "faculty",
+            department: "Computer Science",
+            designation: "Assistant Professor",
+            courses: ["AIML", "Java", "Front-End", "Maths", "Networks"]
+          },
+          { id: 5, username: "student@example.com", password: "password", name: "Demo Student", cgpa: 8.5, totalCgpa: 10 },
+          { id: 6, username: "faculty@example.com", password: "password", name: "Demo Faculty", cgpa: 0, totalCgpa: 10 },
+          { id: 7, username: "admin@example.com", password: "password", name: "Demo Admin", cgpa: 0, totalCgpa: 10 }
         ]
       }
       
@@ -121,28 +130,34 @@ export function AuthProvider({ children }) {
       if (user) {
         const userData = {
           id: user.id.toString(),
-          name: user.name || `Student ${user.id}`,
+          name: user.name || `User ${user.id}`,
           email: user.username,
           username: user.username,
           role: role,
-          department: "Computer Science",
-          enrollmentNumber: `CS${user.id.toString().padStart(7, '0')}`,
-          registeredCourses: user.courses || ["AIML", "Java", "Front-End", "English"],
-          courses: user.courses || ["AIML", "Java", "Front-End", "English"],
-          avatar: "/placeholder-user.jpg",
-          gpa: user.cgpa || 8.5,
-          cgpa: user.cgpa || 8.5,
-          totalCgpa: user.totalCgpa || 10,
-          section: user.section || "A",
-          semester: "Fall 2024"
+          avatar: "/placeholder-user.jpg"
         }
         
-        if (role === 'faculty') {
-          userData.courses = ["CS201", "CS202", "CS203", "CS301", "EN101", "CS204", "CS205"]
-          userData.registeredCourses = []
-        } else if (role === 'admin') {
+        if (role === 'admin') {
+          userData.department = user.department || "Administration"
+          userData.designation = user.designation || "Administrator"
           userData.permissions = ["all"]
           userData.registeredCourses = []
+        } else if (role === 'faculty') {
+          userData.department = user.department || "Computer Science"
+          userData.designation = user.designation || "Faculty Member"
+          userData.courses = user.courses || ["AIML", "Java", "Front-End", "Maths", "Networks"]
+          userData.registeredCourses = []
+        } else {
+          // Student
+          userData.department = user.department || "Computer Science"
+          userData.enrollmentNumber = `CS${user.id.toString().padStart(7, '0')}`
+          userData.registeredCourses = user.courses || ["AIML", "Java", "Front-End", "Maths"]
+          userData.courses = user.courses || ["AIML", "Java", "Front-End", "Maths"]
+          userData.gpa = user.cgpa || 8.5
+          userData.cgpa = user.cgpa || 8.5
+          userData.totalCgpa = user.totalCgpa || 10
+          userData.section = user.section || "A"
+          userData.semester = "Fall 2024"
         }
         
         dispatch({ type: 'SET_USER', payload: userData })

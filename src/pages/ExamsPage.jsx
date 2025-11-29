@@ -338,6 +338,95 @@ export default function ExamsPage() {
           </div>
         </div>
 
+        {/* Exam Seating Plan */}
+        {user?.role === 'student' && (
+          <div className="mb-8">
+            <h2 className="text-xl font-semibold text-gray-900 mb-4">My Exam Seating Plan</h2>
+            <div className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+              <table className="w-full">
+                <thead className="bg-gray-50">
+                  <tr>
+                    <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Exam</th>
+                    <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Date & Time</th>
+                    <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Hall</th>
+                    <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Block</th>
+                    <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Row</th>
+                    <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Seat No.</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-gray-200">
+                  <tr className="hover:bg-gray-50">
+                    <td className="px-6 py-4 text-sm font-medium text-gray-900">AIML Mid-term</td>
+                    <td className="px-6 py-4 text-sm text-gray-900">
+                      <div>Dec 19, 2024</div>
+                      <div className="text-xs text-gray-600">10:00 AM</div>
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-900">Exam Hall A</td>
+                    <td className="px-6 py-4 text-sm text-gray-900">Block 1</td>
+                    <td className="px-6 py-4 text-sm text-gray-900">Row 3</td>
+                    <td className="px-6 py-4">
+                      <span className="inline-flex px-3 py-1 text-sm font-bold rounded-lg bg-blue-100 text-blue-800">
+                        A-15
+                      </span>
+                    </td>
+                  </tr>
+                  <tr className="hover:bg-gray-50">
+                    <td className="px-6 py-4 text-sm font-medium text-gray-900">Java Mid-term</td>
+                    <td className="px-6 py-4 text-sm text-gray-900">
+                      <div>Dec 20, 2024</div>
+                      <div className="text-xs text-gray-600">02:00 PM</div>
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-900">Exam Hall B</td>
+                    <td className="px-6 py-4 text-sm text-gray-900">Block 2</td>
+                    <td className="px-6 py-4 text-sm text-gray-900">Row 5</td>
+                    <td className="px-6 py-4">
+                      <span className="inline-flex px-3 py-1 text-sm font-bold rounded-lg bg-blue-100 text-blue-800">
+                        B-22
+                      </span>
+                    </td>
+                  </tr>
+                  <tr className="hover:bg-gray-50">
+                    <td className="px-6 py-4 text-sm font-medium text-gray-900">Front-End Mid-term</td>
+                    <td className="px-6 py-4 text-sm text-gray-900">
+                      <div>Dec 21, 2024</div>
+                      <div className="text-xs text-gray-600">10:00 AM</div>
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-900">Exam Hall A</td>
+                    <td className="px-6 py-4 text-sm text-gray-900">Block 1</td>
+                    <td className="px-6 py-4 text-sm text-gray-900">Row 4</td>
+                    <td className="px-6 py-4">
+                      <span className="inline-flex px-3 py-1 text-sm font-bold rounded-lg bg-blue-100 text-blue-800">
+                        A-18
+                      </span>
+                    </td>
+                  </tr>
+                  <tr className="hover:bg-gray-50">
+                    <td className="px-6 py-4 text-sm font-medium text-gray-900">Maths Mid-term</td>
+                    <td className="px-6 py-4 text-sm text-gray-900">
+                      <div>Dec 22, 2024</div>
+                      <div className="text-xs text-gray-600">02:00 PM</div>
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-900">Exam Hall C</td>
+                    <td className="px-6 py-4 text-sm text-gray-900">Block 3</td>
+                    <td className="px-6 py-4 text-sm text-gray-900">Row 2</td>
+                    <td className="px-6 py-4">
+                      <span className="inline-flex px-3 py-1 text-sm font-bold rounded-lg bg-blue-100 text-blue-800">
+                        C-08
+                      </span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="mt-4 p-4 bg-yellow-50 border border-yellow-200 rounded-lg">
+              <p className="text-sm text-yellow-800">
+                <strong>Important:</strong> Please arrive 30 minutes before the exam time. Bring your ID card and hall ticket. 
+                Mobile phones and electronic devices are not allowed in the examination hall.
+              </p>
+            </div>
+          </div>
+        )}
+
         {/* Recent Results */}
         {user?.role === 'student' && examResults.length > 0 && (
           <div className="mb-8">
