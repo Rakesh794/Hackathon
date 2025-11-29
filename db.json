@@ -1,0 +1,304 @@
+{
+    "user": [
+        {
+            "id": 1,
+            "username": "2400032966@kluniversity.in",
+            "password": "KL2400608",
+            "name": "Bollu Rakesh kumar yadav",
+            "cgpa": 9.2,
+            "totalCgpa": 10,
+            "courses": ["AIML", "Java", "Front-End", "English"],
+            "section": "A"
+        },
+        {
+            "id": 2,
+            "username": "2400031909@kluniversity.in",
+            "password": "KL2400404",
+            "name": "Virat",
+            "cgpa": 9.0,
+            "totalCgpa": 10,
+            "courses": ["AIML", "Java", "Front-End", "English"],
+            "section": "B"
+        },
+        {
+            "id": 3,
+            "username": "2400032963@kluniversity.in",
+            "password": "KL2400963",
+            "name": "Raghuvarma",
+            "cgpa": 8.95,
+            "totalCgpa": 10,
+            "courses": ["AIML", "Java", "Front-End", "English"],
+            "section": "A"
+        }
+    ],
+    "courses": [
+        {
+            "id": 1,
+            "name": "Artificial Intelligence & Machine Learning",
+            "code": "AIML",
+            "credits": 4,
+            "instructor": "Prasunna",
+            "classroom": "C404"
+        },
+        {
+            "id": 2,
+            "name": "Java Programming",
+            "code": "Java",
+            "credits": 3,
+            "instructor": "Padmavathi",
+            "classroom": "F501"
+        },
+        {
+            "id": 3,
+            "name": "Front-End Development",
+            "code": "Front-End",
+            "credits": 3,
+            "instructor": "K V Prasad",
+            "classroom": "C305"
+        },
+        {
+            "id": 4,
+            "name": "Mathematics",
+            "code": "Maths",
+            "credits": 3,
+            "instructor": "Ibrahim",
+            "classroom": "F202"
+        },
+        {
+            "id": 5,
+            "name": "Computer Networks",
+            "code": "Networks",
+            "credits": 3,
+            "instructor": "Satheesh Babu",
+            "classroom": "C201"
+        }
+    ],
+    "timetable": [
+        {
+            "id": 1,
+            "day": "Monday",
+            "schedule": [
+                {
+                    "time": "09:00 AM - 10:00 AM",
+                    "subject": "AIML",
+                    "instructor": "Prasunna",
+                    "classroom": "C404",
+                    "type": "Theory"
+                },
+                {
+                    "time": "10:00 AM - 11:00 AM",
+                    "subject": "Java",
+                    "instructor": "Padmavathi",
+                    "classroom": "F501",
+                    "type": "Lab"
+                },
+                {
+                    "time": "11:00 AM - 12:00 PM",
+                    "subject": "Front-End",
+                    "instructor": "K V Prasad",
+                    "classroom": "C305",
+                    "type": "Theory"
+                },
+                {
+                    "time": "02:00 PM - 03:00 PM",
+                    "subject": "Maths",
+                    "instructor": "Ibrahim",
+                    "classroom": "F202",
+                    "type": "Theory"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "day": "Tuesday",
+            "schedule": [
+                {
+                    "time": "09:00 AM - 10:00 AM",
+                    "subject": "Java",
+                    "instructor": "Padmavathi",
+                    "classroom": "F501",
+                    "type": "Theory"
+                },
+                {
+                    "time": "10:00 AM - 11:00 AM",
+                    "subject": "AIML",
+                    "instructor": "Prasunna",
+                    "classroom": "C404",
+                    "type": "Lab"
+                },
+                {
+                    "time": "11:00 AM - 12:00 PM",
+                    "subject": "Maths",
+                    "instructor": "Ibrahim",
+                    "classroom": "F202",
+                    "type": "Theory"
+                },
+                {
+                    "time": "02:00 PM - 03:00 PM",
+                    "subject": "Front-End",
+                    "instructor": "K V Prasad",
+                    "classroom": "C305",
+                    "type": "Lab"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "day": "Wednesday",
+            "schedule": [
+                {
+                    "time": "09:00 AM - 10:00 AM",
+                    "subject": "Front-End",
+                    "instructor": "K V Prasad",
+                    "classroom": "C305",
+                    "type": "Theory"
+                },
+                {
+                    "time": "10:00 AM - 11:00 AM",
+                    "subject": "Networks",
+                    "instructor": "Satheesh Babu",
+                    "classroom": "C201",
+                    "type": "Theory"
+                },
+                {
+                    "time": "11:00 AM - 12:00 PM",
+                    "subject": "AIML",
+                    "instructor": "Prasunna",
+                    "classroom": "C404",
+                    "type": "Theory"
+                },
+                {
+                    "time": "02:00 PM - 03:00 PM",
+                    "subject": "Java",
+                    "instructor": "Padmavathi",
+                    "classroom": "F501",
+                    "type": "Lab"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "day": "Thursday",
+            "schedule": [
+                {
+                    "time": "09:00 AM - 10:00 AM",
+                    "subject": "Maths",
+                    "instructor": "Ibrahim",
+                    "classroom": "F202",
+                    "type": "Theory"
+                },
+                {
+                    "time": "10:00 AM - 11:00 AM",
+                    "subject": "Front-End",
+                    "instructor": "K V Prasad",
+                    "classroom": "C305",
+                    "type": "Lab"
+                },
+                {
+                    "time": "11:00 AM - 12:00 PM",
+                    "subject": "Java",
+                    "instructor": "Padmavathi",
+                    "classroom": "F501",
+                    "type": "Theory"
+                },
+                {
+                    "time": "02:00 PM - 03:00 PM",
+                    "subject": "AIML",
+                    "instructor": "Prasunna",
+                    "classroom": "C404",
+                    "type": "Lab"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "day": "Friday",
+            "schedule": [
+                {
+                    "time": "09:00 AM - 10:00 AM",
+                    "subject": "AIML",
+                    "instructor": "Prasunna",
+                    "classroom": "C404",
+                    "type": "Theory"
+                },
+                {
+                    "time": "10:00 AM - 11:00 AM",
+                    "subject": "Java",
+                    "instructor": "Padmavathi",
+                    "classroom": "F501",
+                    "type": "Theory"
+                },
+                {
+                    "time": "11:00 AM - 12:00 PM",
+                    "subject": "Front-End",
+                    "instructor": "K V Prasad",
+                    "classroom": "C305",
+                    "type": "Theory"
+                },
+                {
+                    "time": "02:00 PM - 03:00 PM",
+                    "subject": "Networks",
+                    "instructor": "Satheesh Babu",
+                    "classroom": "C201",
+                    "type": "Theory"
+                }
+            ]
+        }
+    ],
+    "attendance": [
+        {
+            "userId": 1,
+            "courseCode": "AIML",
+            "date": "2024-12-01",
+            "status": "Present"
+        },
+        {
+            "userId": 1,
+            "courseCode": "Java",
+            "date": "2024-12-01",
+            "status": "Present"
+        },
+        {
+            "userId": 1,
+            "courseCode": "Front-End",
+            "date": "2024-12-01",
+            "status": "Absent"
+        },
+        {
+            "userId": 1,
+            "courseCode": "English",
+            "date": "2024-12-01",
+            "status": "Present"
+        }
+    ],
+    "grades": [
+        {
+            "userId": 1,
+            "courseCode": "AIML",
+            "assignment": "Mid-term",
+            "grade": "A+",
+            "points": 98
+        },
+        {
+            "userId": 1,
+            "courseCode": "Java",
+            "assignment": "Project 1",
+            "grade": "A",
+            "points": 95
+        },
+        {
+            "userId": 1,
+            "courseCode": "Front-End",
+            "assignment": "Portfolio",
+            "grade": "A",
+            "points": 92
+        },
+        {
+            "userId": 1,
+            "courseCode": "English",
+            "assignment": "Essay",
+            "grade": "A-",
+            "points": 88
+        }
+    ]
+}

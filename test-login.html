@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Test</title>
+</head>
+<body>
+    <h1>Login Test Instructions</h1>
+    <p>Open your browser and go to: <a href="http://localhost:5178" target="_blank">http://localhost:5178</a></p>
+    
+    <h2>Test Steps:</h2>
+    <ol>
+        <li>Click on "Student Demo" button</li>
+        <li>Verify the form is filled with:
+            <ul>
+                <li>Role: Student</li>
+                <li>Email: student@example.com</li>
+                <li>Password: password</li>
+                <li>CAPTCHA should show "Bypassed for demo"</li>
+            </ul>
+        </li>
+        <li>Click "Sign In" button</li>
+        <li>Check browser console (F12) for debug logs</li>
+        <li>Should navigate to dashboard</li>
+    </ol>
+    
+    <h2>Alternative Test:</h2>
+    <ol>
+        <li>Manually enter:
+            <ul>
+                <li>Role: Student</li>
+                <li>Email: student@example.com</li>
+                <li>Password: password</li>
+                <li>CAPTCHA: (any text, it's bypassed for demo accounts)</li>
+            </ul>
+        </li>
+        <li>Click "Sign In"</li>
+    </ol>
+</body>
+</html>
